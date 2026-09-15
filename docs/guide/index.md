@@ -24,15 +24,15 @@ import { signupUrl, memberUrl } from '../.vitepress/appLinks'
 ## 六大部门,总有一个适合你
 
 <div class="card-grid cols-2">
-  <a class="card" href="/department/video"><span class="icon">🎬</span><span><span class="name">视频部(A/B)</span><span class="desc">活动摄像与成片制作</span></span></a>
-  <a class="card" href="/department/photo"><span class="icon">📷</span><span><span class="name">摄影部</span><span class="desc">活动跟拍与图集供图</span></span></a>
-  <a class="card" href="/department/audio"><span class="icon">🎙️</span><span><span class="name">音频部</span><span class="desc">收音调音与音频后期</span></span></a>
-  <a class="card" href="/department/caibian"><span class="icon">✍️</span><span><span class="name">采编部(A/B)</span><span class="desc">采写、推文与专题策划</span></span></a>
-  <a class="card" href="/department/office"><span class="icon">🗂️</span><span><span class="name">办公室</span><span class="desc">统筹协调与招新组织</span></span></a>
-  <a class="card" href="/department/design"><span class="icon">🎨</span><span><span class="name">设计部</span><span class="desc">海报物料与视觉包装</span></span></a>
+  <a class="card" href="/department/video"><span class="icon">🎬</span><span><span class="name">视频部(A/B)</span><span class="desc">活动拍摄、短视频制作与抖音/视频号发布</span></span></a>
+  <a class="card" href="/department/photo"><span class="icon">📷</span><span><span class="name">摄影部</span><span class="desc">活动拍摄与推文配图素材</span></span></a>
+  <a class="card" href="/department/audio"><span class="icon">🎙️</span><span><span class="name">音频部</span><span class="desc">校园广播站播音、读稿与视频配音</span></span></a>
+  <a class="card" href="/department/caibian"><span class="icon">✍️</span><span><span class="name">采编部(A/B)</span><span class="desc">微信公众号文章制作与活动现场采访</span></span></a>
+  <a class="card" href="/department/office"><span class="icon">🗂️</span><span><span class="name">办公室</span><span class="desc">资料档案、操评与 PU 学分申报</span></span></a>
+  <a class="card" href="/department/design"><span class="icon">🎨</span><span><span class="name">设计部</span><span class="desc">宣传海报与微信表情包设计</span></span></a>
 </div>
 
-> ⚠️ 以上为 2026-2027 学年架构;具体职责说明为拟定稿,以中心内部确认为准。
+> ⚠️ 以上为 2026-2027 学年架构;点击卡片可查看各部门的日常职责。
 
 ## 招新 QQ 群
 
