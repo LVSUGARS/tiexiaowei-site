@@ -1,0 +1,29 @@
+# CODEOWNERS —— 哪些文件必须由谁审核
+# 配合 main 分支保护的「Require review from Code Owners」使用:
+# 非 admin 协作者的 PR 只要碰到下面的路径,就必须由对应负责人批准才能合入。
+# 仓库所有者(admin)不受分支保护限制,仍可直接推送,不影响日常维护。
+
+# 全仓库兜底:任何改动都请所有者过一眼
+*                               @LVSUGARS
+
+# ===== 数据源文件(改动最需谨慎)=====
+/data/                          @LVSUGARS
+/docs/.vitepress/data/          @LVSUGARS
+/docs/.vitepress/appLinks.ts    @LVSUGARS
+/docs/public/                   @LVSUGARS
+
+# ===== 档案馆与台账内容(只增不改,历史即档案)=====
+/docs/activity/                 @LVSUGARS
+/docs/library/                  @LVSUGARS
+/docs/resources/                @LVSUGARS
+/docs/stories/                  @LVSUGARS
+
+# ===== 部门与年册(换届留痕)=====
+/docs/department/               @LVSUGARS
+
+# ===== 站点配置与协作规范 =====
+/docs/.vitepress/config.mts     @LVSUGARS
+/docs/.vitepress/theme/         @LVSUGARS
+/.github/                       @LVSUGARS
+AGENTS.md                       @LVSUGARS
+PLAN.md                         @LVSUGARS
