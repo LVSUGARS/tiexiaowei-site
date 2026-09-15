@@ -48,7 +48,9 @@ docs/
 
 ## 发布流程
 
-main 分支 push → GitHub Actions 自动构建并发布到 GitHub Pages(工作流见 `.github/workflows/deploy.yml`)。日常内容更新走 PR,由当值维护者合并。
+main 分支 push → GitHub Actions 自动构建并发布到 GitHub Pages(工作流见 `.github/workflows/deploy.yml`),约 2–4 分钟上线。
+
+`main` 已开启分支保护:协作者**必须走 Pull Request 并由维护者批准**;改动数据文件还会触发 CODEOWNERS,需仓库所有者批准。协作细节见[协作与贡献流程](/maintainer/contributing)。
 
 ## 管理后台
 

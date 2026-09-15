@@ -33,9 +33,9 @@ import { maintainers, contributors } from '../.vitepress/data/maintainers'
 欢迎为这座档案馆添砖加瓦,两条路径任选:
 
 - **不会 Markdown、不用 Git**:把材料(Word、照片、链接均可)发给任意一位维护者,说明想放在哪个栏目,维护者会代为上架——档案馆不设门槛
-- **会用 Markdown + Git**:直接向 GitHub 仓库提 PR(🚧 仓库地址待补),请先阅读[收录指南](/resources/contribute)与[维护指南](/maintainer/guide)
+- **会用 Markdown + Git**:直接向 GitHub 仓库提 PR(仓库:<https://github.com/LVSUGARS/tiexiaowei-site>),请先阅读[协作与贡献流程](/maintainer/contributing)、[收录指南](/resources/contribute)与[维护指南](/maintainer/guide)
 
-联系方式:<VPBadge type="warning">待补</VPBadge> 维护者 QQ / 邮箱,经本人同意后展示。
+联系方式:<VPBadge type="warning">待补充</VPBadge> 维护者 QQ / 邮箱,经本人同意后展示。
 
 ## 资料贡献者
 
@@ -47,4 +47,4 @@ import { maintainers, contributors } from '../.vitepress/data/maintainers'
 
 ## 页面历史
 
-🚧 每页底部的"最后编辑于 / 查看完整历史"(GitChangelog)将在 git 仓库建立后(M4)接入——档案馆的每一笔变更都值得留痕。
+每页底部的"页面历史"(GitChangelog)已接入,记录该页面的每一次提交——档案馆的每一笔变更都留痕。改动前请先读[协作与贡献流程](/maintainer/contributing)。

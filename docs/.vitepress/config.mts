@@ -194,6 +194,7 @@ export default defineConfig({
           items: [
             { text: '站点维护人员', link: '/maintainer/' },
             { text: '数据更新教程', link: '/maintainer/update-tutorial' },
+            { text: '协作与贡献流程', link: '/maintainer/contributing' },
             { text: '维护指南', link: '/maintainer/guide' }
           ]
         },
