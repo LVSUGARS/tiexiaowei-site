@@ -39,3 +39,5 @@ pnpm preview      # 预览构建产物
 ## 授权
 
 除特别声明外,文字内容 CC BY-NC-SA 4.0;站内图片、视频版权归原作者所有。
+
+站点中由 LVSUGARS 有权许可的原创软件代码及开发文档另采用 [MIT License](LICENSE)。上述文字与图片、视频许可不变；学校及工作室素材、标识和第三方内容不属于 MIT 授权范围，详见 [许可范围](LICENSE-SCOPE.md)。
